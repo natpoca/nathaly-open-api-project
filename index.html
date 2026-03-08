@@ -4,6 +4,8 @@
         <meta charset="UTF-8">
         <title>Dog API Project</title>
         <link rel="stylesheet" href="index.css">
+        <link rel="stylesheet" href="style.css">
+
         <script src="index.js" defer></script>
     </head>
 
@@ -11,9 +13,22 @@
 
         <h1>Dog API Project</h1>
         <p>Testing the Dog open source API</p>
-        <p>Random dog image from TheDogAPI</p>
+
+        <!-- Random Dog Selection Button (First Data Point) -->
+        <h2>Dog Explorer</h2>
+        
+        <button onclick="getRandomDog()">Show New Dog</button>
+
+        <br><br>
 
         <img id="dog-image" src="" alt="Random Dog" width="300">
+
+        <!-- Dog Breed Gallery (Second Data Point) -->
+         <h2>Dog Gallery</h2>
+
+         <button onclick="getDogGallery()">Show Dog Gallery</button>
+
+         <div id="dog-gallery"></div>
 
     </body>
 </html>
