@@ -45,3 +45,4 @@ function getDogGallery() {
             console.error("Error fetching dog gallery data:", error);
         });
 }
+getRandomDog();
